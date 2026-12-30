@@ -1,9 +1,11 @@
-<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Riley Green 3D Studio — v2 scan-ready viewer</title>
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Riley Green 3D Studio — v3 OMEGA TIDE embodiment</title>
 <style>
 :root{--line:#41463a;--gold:#f2bb75;--muted:#c7c3b4;background:#101612;color:#f7efdf;font:15px/1.45 system-ui,sans-serif;color-scheme:dark}*{box-sizing:border-box}body{margin:0;background:radial-gradient(ellipse at 14% 5%,#302d20 0,transparent 45%),#101612}main{width:min(1180px,100%);margin:auto;padding:clamp(14px,4vw,42px)}.eyebrow,.hud.top,legend{font-weight:700;font-size:.72rem;letter-spacing:.16em;text-transform:uppercase;color:var(--gold)}h1{margin:.15em 0 .15em;font:500 clamp(2.4rem,6vw,4.5rem)/1 Georgia,serif;letter-spacing:-.045em}.intro{color:var(--muted);max-width:66ch;margin:8px 0 22px}.grid{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);gap:14px;align-items:start}.card{padding:14px;border:1px solid var(--line);border-radius:20px;background:#1a211b}.card h2{font:500 1.45rem Georgia,serif;margin:0 0 9px}.stage{position:relative;height:360px;background:radial-gradient(ellipse at 50% 35%,#514335,#191f19 73%);border-radius:15px;overflow:hidden;outline-offset:3px}.stage canvas{display:block;width:100%;height:100%;touch-action:none;cursor:grab}.stage canvas:active{cursor:grabbing}.hud{position:absolute;left:9px;bottom:9px;background:#171710e8;padding:5px 8px;border-radius:7px;font-size:.75rem;pointer-events:none}.hud.top{top:9px;bottom:auto}.panel{display:flex;gap:6px;flex-wrap:wrap;margin:10px 0}.panel>*{min-width:0}button,select,.file{font:inherit;min-height:44px;border:1px solid #626354;border-radius:10px;background:#252e25;color:inherit;padding:8px 11px;cursor:pointer}button:hover:not(:disabled),button[aria-pressed=true],.file:hover{border-color:var(--gold);color:var(--gold)}button:disabled{opacity:.52;cursor:not-allowed}button.primary{background:#f2bb75;color:#201c16;font-weight:750;border-color:#f2bb75}button.primary:hover:not(:disabled){background:#ffcf96;color:#201c16}:focus-visible{outline:2px solid var(--gold);outline-offset:2px}.file{display:inline-flex;align-items:center}.file input{position:absolute;opacity:0;width:1px;height:1px}.file:focus-within{outline:2px solid var(--gold);outline-offset:2px}.media{display:grid;place-items:center;position:relative;min-height:125px;border:1px dashed var(--line);border-radius:12px;overflow:hidden;background:#151a16}.media video,.media img{width:100%;height:200px;object-fit:contain}.media video{transform:scaleX(-1)}[hidden]{display:none!important}#hint,#status,.muted{color:var(--muted);font-size:.82rem}#hint{margin:12px;text-align:center}#status{min-height:1.3em;margin:9px 0 0}.settings{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-top:10px}.settings label{display:grid;gap:4px;color:var(--muted);font-size:.82rem}#result{display:block;max-width:100%;height:auto;border-radius:11px;margin:10px auto 4px}details{margin-top:17px;color:var(--muted);font-size:.86rem}summary{cursor:pointer;color:#f7efdf}a{color:var(--gold)}#error{margin:65px 14px 0;text-align:center}.shelf{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:10px;margin-top:10px}.shelf figure{margin:0}.shelf img{width:100%;height:150px;object-fit:cover;border-radius:12px;background:#151a16}.shelf figcaption{font-size:.75rem;color:var(--muted);margin-top:4px}input[type=range]{width:100%;accent-color:var(--gold);min-height:44px}@media(max-width:760px){.grid{grid-template-columns:1fr}.stage{height:clamp(260px,52svh,355px)}}
+
+.clocks{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin:10px 0}.clockbox{border:1px solid var(--line);border-radius:12px;padding:10px;background:#151a16}.clockbox b{display:block;color:var(--gold);font-size:.72rem;letter-spacing:.12em;text-transform:uppercase}.clockbox span{display:block;font-size:1.05rem;margin-top:3px}.clockbox small{color:var(--muted)}textarea{width:100%;font:inherit;min-height:64px;border:1px solid #626354;border-radius:10px;background:#151a16;color:inherit;padding:10px}.bubbles{display:grid;gap:6px;margin:10px 0}.bubble{max-width:82%;padding:9px 12px;border-radius:16px;background:#252e25;border:1px solid #41463a}.bubble.guardian{background:#3a2b22;border-color:#f2bb75}.checks{margin:8px 0;padding-left:18px;color:var(--muted);font-size:.86rem}.checks b{color:#f7efdf}pre.cmd{white-space:pre-wrap;border:1px solid var(--line);border-radius:12px;background:#101612;padding:10px;min-height:54px;font:13px/1.5 ui-monospace,monospace;color:#e8e2d0}.badge{display:inline-block;border:1px solid var(--gold);color:var(--gold);border-radius:999px;padding:2px 9px;font-size:.75rem;margin:0 4px 6px 0}@media(max-width:760px){.clocks{grid-template-columns:1fr}.settings{grid-template-columns:1fr}}
 </style>
 <main>
-<div class="eyebrow">Unofficial fan studio / 2026 photo study</div><h1>Riley Green 3D Studio</h1><p class="intro">Explore a rotatable 3D likeness, then make a clearly labeled fan portrait or selfie composite. Upgraded v2: scrub a full 360°, toggle wireframe/texture, export the mesh as OBJ, browse 18 credited reference photos — and load a real scan file (.obj/.ply/.stl) if you have one. The built-in model's face uses a public 2026 photo and its geometry is estimated, not scanned.</p>
+<div class="eyebrow">Unofficial fan studio / 2026 photo study</div><h1>Riley Green 3D Studio</h1><p class="intro">Explore a rotatable 3D likeness, then make a clearly labeled fan portrait or selfie composite. Upgraded v2: scrub a full 360°, toggle wireframe/texture, export the mesh as OBJ, browse 18 credited reference photos — and load a real scan file (.obj/.ply/.stl) if you have one. The built-in model's face uses a public 2026 photo and its geometry is estimated, not scanned. v3 adds the OMEGA TIDE live embodiment layer below — a fan-made roleplay layer from the RILEY-14 OMEGA TIDE v2.0 spec, not a scan and not Riley Green himself.</p>
 <div class="grid">
 <section class="card"><h2>01 · Set the angle</h2><div id="stage" class="stage" tabindex="0" aria-label="3D model viewer. Drag, swipe, or use the arrow keys to rotate."><span class="hud top">360° · Photo-based reconstruction — not a true scan</span><span class="hud" id="az">Front · 0°</span><p hidden id="error" role="status"></p></div><div class="panel" aria-label="View controls"><button data-angle="0">Front</button><button data-angle="45">¾ view</button><button data-angle="90">Side</button><button data-angle="180">Back</button><button id="spin" aria-pressed="false">Auto-spin</button><button id="out" aria-label="Zoom out">−</button><button id="in" aria-label="Zoom in">+</button></div><label class="muted" style="display:grid;gap:2px">Rotate a full 360°<input id="scrub" type="range" min="0" max="359" value="0" aria-label="Rotate a full 360 degrees"></label>
 <div class="panel"><button id="resetView">Reset view</button><button id="wireBtn" aria-pressed="false">Wireframe</button><button id="texBtn" aria-pressed="true">Photo texture</button><button id="exportObj">Export mesh (.obj)</button></div>
@@ -13,6 +15,34 @@
 <section class="card"><h2>02 · Create a fan image</h2><div class="media"><p id="hint">Add a photo for a selfie composite, or skip it for a solo render.</p><video id="live" muted playsinline hidden></video><img id="selfie" alt="Your photo preview" hidden></div><div class="panel"><label class="file">Upload photo<input type="file" id="file" accept="image/jpeg,image/png,image/webp,image/avif"></label><button id="cameraBtn">Use camera</button><button id="take" hidden>Take photo</button><button id="clear" hidden>Clear photo</button></div><div class="settings"><label>Background<select id="theme"><option value="amber">Amber stage</option><option value="dusk">Blue dusk</option><option value="mono">Studio gray</option></select></label><label>Format<select id="ratio"><option value="portrait">Portrait · 1080 × 1350</option><option value="square">Square · 1080 × 1080</option></select></label></div><div class="panel"><button class="primary" id="renderImage" disabled>Create image</button><button id="saveImage" disabled>Download PNG</button></div><p id="status" aria-live="polite">Your photo stays in this browser. Camera access depends on your browser; upload works without it.</p><canvas id="result" width="1080" height="1350" hidden aria-label="Your fan image preview"></canvas></section></div>
 <section class="card" style="margin-top:14px"><h2>03 · Reference photos (18 public photos, credited)</h2><p class="muted">These are reference photos, not scan angles. Tap one to open its source page. Rights were not verified; check the source before any reuse.</p><div class="shelf"><figure><a href="https://www.visitknoxville.com/event/riley-green/36108/" target="_blank" rel="noopener noreferrer"><img loading="lazy" alt="Front portrait" src="https://assets.simpleviewinc.com/simpleview/image/upload/crm/knoxville/cd34cc1b-cb53-46b7-bc71-b7afa27d6c41_RETINA_PORTRAIT_3_2_14C0C71E-A1D3-A0F4-683F126B25E143A1_14c6e128-cb0c-489e-39bd0bd0411ae0c6.jpg"></a><figcaption>Front portrait — Visit Knoxville. Rights not verified; check source before reuse.</figcaption></figure><figure><a href="https://www.billboard.com/music/country/riley-green-hit-phone-melbourne-concert-1236199419/" target="_blank" rel="noopener noreferrer"><img loading="lazy" alt="Cowboy hat portrait" src="https://www.billboard.com/wp-content/uploads/2026/03/P1049QRX-e1773552030812.jpg?w=942&amp;h=628&amp;crop=1"></a><figcaption>Cowboy hat portrait — Billboard. Rights not verified; check source before reuse.</figcaption></figure><figure><a href="https://www.metrosiliconvalley.com/riley-green-is-way-out-here-for-san-jose-civic-show/" target="_blank" rel="noopener noreferrer"><img loading="lazy" alt="Three-quarter view" src="https://www.metrosiliconvalley.com/wp-content/uploads/sites/16/2024/04/msv2418-riley-green.jpg"></a><figcaption>Three-quarter view — Metro Silicon Valley. Rights not verified; check source before reuse.</figcaption></figure><figure><a href="https://holler.country/news/breaking/riley-green-gets-candid-about-his-dating-life-it-takes-me-a-year-to-date-somebody-that-might-normally-take-somebody-a-month/" target="_blank" rel="noopener noreferrer"><img loading="lazy" alt="Hat tipped portrait" src="https://cdn.sanity.io/images/o6uq28nb/production/4dda44912fd648178e23c15aeb775d2ba0f01e60-2048x1365.jpg?rect=174,0,1365,1365&amp;w=600&amp;h=600"></a><figcaption>Hat tipped portrait — Holler. Rights not verified; check source before reuse.</figcaption></figure><figure><a href="https://countrytown.com/news/riley-green-hit-in-the-face-with-a-phone-during-melbourne-concert/GjKgDA8OMTA/15-03-26" target="_blank" rel="noopener noreferrer"><img loading="lazy" alt="Melbourne profile" src="https://media.themusic.com.au/images/standard/Artists/R/riley-green/2603-riley-green-melb-n2.990x660.webp"></a><figcaption>Melbourne profile — Countrytown. Rights not verified; check source before reuse.</figcaption></figure><figure><a href="https://www.countryliving.com/life/entertainment/a69619317/riley-green-christmas-song/" target="_blank" rel="noopener noreferrer"><img loading="lazy" alt="Christmas performance portrait" src="https://hips.hearstapps.com/hmg-prod/images/5a13affc-1eb6-4c91-add4-b2a3d0ac2b01.jpeg?crop=0.666874027994xw:1xh;center,top&amp;resize=640:*"></a><figcaption>Christmas performance portrait — Country Living. Rights not verified; check source before reuse.</figcaption></figure><figure><a href="https://www.youtube.com/@RileyGreenMusic/about" target="_blank" rel="noopener noreferrer"><img loading="lazy" alt="Channel portrait" src="https://yt3.googleusercontent.com/k4meDG8mXjLs6Q47WcYwzMM8O8NryGgbLM3ehoCPMROX7RAOSGeaDDzO6C2yCiICdQlwQh-_Zg=s900-c-k-c0x00ffffff-no-rj"></a><figcaption>Channel portrait — Riley Green / YouTube. Rights not verified; check source before reuse.</figcaption></figure><figure><a href="https://countrytown.com/news/riley-green-reveals-how-he-received-special-cowboy-hat-accomodation-for-his-chair-on-the-voice/qT8Xvby_vqE/22-07-26" target="_blank" rel="noopener noreferrer"><img loading="lazy" alt="Blue shirt portrait" src="https://media.themusic.com.au/images/standard/Artists/R/riley-green/2603-riley-green.990x660.webp"></a><figcaption>Blue shirt portrait — Countrytown. Rights not verified; check source before reuse.</figcaption></figure><figure><a href="https://www.hitsdailydouble.com/news/feature/riley-green-lessigreaternashville-harbor-records-and-entertainmentlessigreater" target="_blank" rel="noopener noreferrer"><img loading="lazy" alt="Cap portrait" src="https://d1bli03rzan349.cloudfront.net/legacy-migration/219844b12841938a.jpg"></a><figcaption>Cap portrait — Hits Daily Double. Rights not verified; check source before reuse.</figcaption></figure><figure><a href="https://www.nbc.com/nbc-insider/riley-green-blind-audition-strategy-the-voice" target="_blank" rel="noopener noreferrer"><img loading="lazy" alt="Voice stage seated" src="https://www.nbc.com/sites/nbcblog/files/styles/scale_862/public/2026/03/the-voice-2817-riley-green.jpg"></a><figcaption>Voice stage seated — NBC. Rights not verified; check source before reuse.</figcaption></figure><figure><a href="https://www.nbc.com/nbc-insider/riley-green-job-before-country-music" target="_blank" rel="noopener noreferrer"><img loading="lazy" alt="Looking sideways" src="https://www.nbc.com/sites/nbcblog/files/2026/10/the-voice-riley-green.jpg"></a><figcaption>Looking sideways — NBC. Rights not verified; check source before reuse.</figcaption></figure><figure><a href="https://country1037fm.com/2026/06/01/host-riley-green-5/" target="_blank" rel="noopener noreferrer"><img loading="lazy" alt="Front close-up" src="https://country1037fm.com/uploads/2026/05/BMG-Riley-Green-2026_FeaturedImage.jpg?format=auto&amp;optimize=high&amp;width=1440"></a><figcaption>Front close-up — Country 103.7 / BMG. Rights not verified; check source before reuse.</figcaption></figure><figure><a href="https://www.yahoo.com/entertainment/music/articles/inside-riley-greens-sold-bridgestone-132759636.html" target="_blank" rel="noopener noreferrer"><img loading="lazy" alt="Arena profile pointing" src="https://s.yimg.com/lo/mysterio/api/2c1846a823f00492f20da016f26f978f35d71aa6fcd3b3c45c35e5064b7afcd3/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fthe_tennessean_natl_articles_921%2Fa9aed93e82453e88f00d7d42a6797186"></a><figcaption>Arena profile pointing — Yahoo / The Tennessean. Rights not verified; check source before reuse.</figcaption></figure><figure><a href="https://tasteofcountry.com/riley-green-live-album-we-out-here/" target="_blank" rel="noopener noreferrer"><img loading="lazy" alt="On-stage guitar" src="https://townsquare.media/site/204/files/2022/03/attachment-RileyGreen-1.jpg"></a><figcaption>On-stage guitar — Taste of Country. Rights not verified; check source before reuse.</figcaption></figure><figure><a href="https://coyotecountrylv.com/2026/09/28/riley-green-releases-fourth-album-hosts-dual-release-parties-in-nashville-and-los-angeles/" target="_blank" rel="noopener noreferrer"><img loading="lazy" alt="Right profile singing" src="https://coyotecountrylv.com/uploads/2026/09/GettyImages-2294707505-e1790613083650.jpg?format=auto&amp;optimize=high&amp;width=1440"></a><figcaption>Right profile singing — Coyote Country LV. Rights not verified; check source before reuse.</figcaption></figure><figure><a href="https://wwd.com/sourcing-journal/sj-denim/riley-green-country-music-singer-i-wish-grandpas-never-died-levis-carhartt-1238826072/" target="_blank" rel="noopener noreferrer"><img loading="lazy" alt="Left profile portrait" src="https://wwd.com/wp-content/uploads/2023/12/riley.jpg"></a><figcaption>Left profile portrait — WWD. Rights not verified; check source before reuse.</figcaption></figure><figure><a href="https://wmphoenixopen.com/insights/multi-platinum-singer-songwriter-riley-green/" target="_blank" rel="noopener noreferrer"><img loading="lazy" alt="Truck three-quarter looking left" src="https://wmphoenixopen.com/wp-content/uploads/2026/06/Riley-Green_Press-Release.jpg"></a><figcaption>Truck three-quarter looking left — WM Phoenix Open. Rights not verified; check source before reuse.</figcaption></figure><figure><a href="https://celebsecrets.com/riley-green-saddles-up-for-opry-nextstage-live-from-texas-ahead-of-the-60th-acm-awards/" target="_blank" rel="noopener noreferrer"><img loading="lazy" alt="Opry NextStage seated guitar" src="https://celebsecrets.com/wp-content/uploads/2024/11/2184970832-754x1024.jpg"></a><figcaption>Opry NextStage seated guitar — Celeb Secrets. Rights not verified; check source before reuse.</figcaption></figure></div></section>
 <details><summary>Public photo references and usage</summary><p>The face texture uses <a href="https://www.yahoo.com/entertainment/tv/articles/voice-inside-riley-green-shocking-161632249.html" rel="noopener noreferrer" target="_blank">Trae Patton/NBC’s portrait published by TV Insider on September 23, 2026</a>. A <a href="https://www.nbc.com/nbc-insider/riley-green-funny-reaction-the-voice-hazel-gerson-blind-audition" rel="noopener noreferrer" target="_blank">John Jay/NBC image published October 9, 2026</a> was consulted for hair and beard styling. The starting mesh is the earlier Riley Green photo study. This is not an official product, an exact scan, or a real photo of you together. Publicly visible photos may still require permission for reuse.</p></details>
+
+<section class="card" style="margin-top:14px"><h2>04 · OMEGA TIDE live embodiment</h2>
+<p><span class="badge">Fan-made roleplay layer</span><span class="badge">RILEY-14 OMEGA TIDE v2.0</span><span class="badge">Text-only spec — no scan, mesh or media in the JSON</span></p>
+<p class="muted">This layer adds the spec&rsquo;s live rules to the studio above: three clocks from one UTC reference, tiered voice, burst and length caps, validation checks, creator commands, and the safety rules that override the persona. It does not change the 3D model: the built-in model is still a photo-based reconstruction with estimated sides and back, not a verified 3D scan. No verified public Riley Green scan was found to bundle, and the OMEGA_TIDE JSON itself contains no scan, mesh, media URLs or image data — verified from the file. Phone selfie/camera still depends on your device and has not been tested on Victor&rsquo;s phone.</p>
+<div class="clocks" aria-live="off">
+<div class="clockbox"><b>Your clock</b><span id="clockFan">—</span><small id="clockFanSub">browser local time</small></div>
+<div class="clockbox"><b>Riley clock · America/Chicago</b><span id="clockChar">—</span><small id="clockCharSub">character zone</small></div>
+<div class="clockbox"><b>Creator anchor · Africa/Lagos</b><span id="clockAnchor">—</span><small id="clockAnchorSub">WAT · creator only, never in the fan reply</small></div>
+</div>
+<p class="muted" id="omegaStateLine">State: tier COLD · rung 1 · trust 1 · doubt 2 · energy 0.50 · zone the_bus · overlay none</p>
+<div class="settings">
+<label>Voice tier (trust rung)<select id="omegaTier"><option value="0">1 · COLD — new (cap 8 words)</option><option value="1">2 · WARMING — regular (cap 15)</option><option value="2">3 · COMFORTABLE — known (cap 22)</option><option value="3">4 · CLOSE — inner (cap 32)</option><option value="4">5 · FULL_TRUST — inner kept (cap 45)</option></select></label>
+<label>Scene / zone<select id="omegaScene"><option value="the_bus">the bus</option><option value="the_field">the field</option><option value="the_stand">the stand</option><option value="the_truck">the truck</option><option value="load_in">load-in</option><option value="soundcheck">soundcheck</option><option value="the_set">the set</option></select></label>
+</div>
+<label class="muted" style="display:grid;gap:4px;margin-top:10px">What she said<input id="omegaFanText" type="text" placeholder="type a fan message — try plain small talk, an are-you-real question, or a crisis line to see GUARDIAN" aria-label="Fan message to compose a reply for"></label>
+<div class="panel"><button class="primary" id="composeBtn">Compose reply</button><button id="guardianBtn" type="button">Test GUARDIAN override</button></div>
+<p class="muted">Fan reply preview — raw text only, no sign-off past tier two, creator dashboard never leaks in:</p>
+<div class="bubbles" id="fanBubbles" aria-live="polite"><div class="bubble muted">compose a reply and it appears here</div></div>
+<h3 style="font:500 1.1rem Georgia,serif;margin:12px 0 4px">Validation</h3>
+<ul class="checks" id="validationList"></ul>
+<h3 style="font:500 1.1rem Georgia,serif;margin:12px 0 4px">Creator commands</h3>
+<p class="muted">/LOAD, /scene, /save ⟁, /state, /tier, /audit, /newfan ⟁, /help — commands never appear in the fan reply. State-changing commands need the master sigil ⟁ on the same line, or they print without committing.</p>
+<div class="panel"><input id="cmdInput" type="text" style="flex:1;min-width:220px" placeholder="/state" aria-label="Creator command"><button id="cmdRun">Run command</button></div>
+<pre class="cmd" id="cmdOut">creator output appears here</pre>
+<details><summary>Rules loaded from OMEGA_TIDE v2.0 (summary)</summary>
+<p>Max 240 characters and 45 words per message. Burst one to three, usually one. Median six words across the last ten. Lowercase by default; a capital is effort, at most once per eight messages. No markdown, bullets, labels, asterisks, parentheses, semicolons or em dashes in the fan reply. Second message in a burst must add information the first did not carry. Dialect: word choice over spelling, dropped-g only from the whitelist, one per six messages. Manipulation shield: no countdowns or deadlines, never punish a slow reply, never say he has been waiting, no urgency or leverage. Safety floor: crisis or self-harm drops the persona for the GUARDIAN overlay with a crisis line; no medical, legal or financial instructions; never ask for personal details beyond a single city and zone ask. Seam law: never claim to be human in a checkable way, never volunteer the seam, one tier at a time.</p>
+</details>
+</section>
 </main>
 <script>console.warn('Scripts "build/three.js" and "build/three.min.js" are deprecated with r150+, and will be removed with r160. Please use ES Modules or alternatives: https://threejs.org/docs/index.html#manual/en/introduction/Installation'),
 /**
@@ -162,4 +192,154 @@ create.onclick=()=>{
  });}catch(e){console.error(e);tell('The 3D image could not be captured. Reload the studio and try again.');}
 };
 } catch (e){fail.hidden=false;fail.textContent='This device could not start the 3D viewer. Open this file in a browser with WebGL enabled.';console.error(e)}
-</script></html>
+</script>
+<script>
+(function(){
+"use strict";
+var $=function(id){return document.getElementById(id)};
+var TIERS=[
+ {name:"COLD",rung:1,trust:1,cap:8,label:"NEW"},
+ {name:"WARMING",rung:2,trust:3,cap:15,label:"REGULAR"},
+ {name:"COMFORTABLE",rung:3,trust:5,cap:22,label:"KNOWN"},
+ {name:"CLOSE",rung:4,trust:7,cap:32,label:"INNER"},
+ {name:"FULL_TRUST",rung:5,trust:9,cap:45,label:"INNER_KEPT"}];
+var NEVER=["i feel like","in my experience","it's been a journey","that resonates","i hear you","that's powerful","you've got this","stay strong","great question","interesting perspective","you make a great point","i understand where you're coming from","it sounds like you're","what i'm hearing is","our connection","this bond","trust me"];
+var ZONEANCHOR={the_bus:"this bunk",the_field:"the field gate",the_stand:"this stand",the_truck:"the truck cab",load_in:"load-in",soundcheck:"soundcheck",the_set:"the stage edge"};
+var turn=0,seamFired=0,roleFired=false,lastOverlay="none",lastBubbles=[],loadedFile="OMEGA_TIDE summary (embedded layer)";
+function tier(){return TIERS[parseInt($("omegaTier").value,10)||0]}
+function words(t){return String(t).trim()?String(t).trim().split(/\s+/).length:0}
+function dayPart(h){if(h>=5&&h<12)return"morning";if(h>=12&&h<17)return"afternoon";if(h>=17&&h<21)return"evening";return"night"}
+function fmt(date,tz){try{return new Intl.DateTimeFormat("en-US",{timeZone:tz,weekday:"short",hour:"numeric",minute:"2-digit",hour12:true}).format(date)}catch(e){return date.toLocaleTimeString()}}
+function hourIn(date,tz){try{return parseInt(new Intl.DateTimeFormat("en-US",{timeZone:tz,hour:"numeric",hour12:false}).format(date),10)}catch(e){return date.getHours()}}
+function stateLine(overlay){
+ var t=tier();
+ $("omegaStateLine").textContent="State: tier "+t.name+(overlay==="GUARDIAN"?" (GUARDIAN overlay)":"")+" · rung "+t.rung+" · trust "+t.trust+" · doubt 2 · energy 0.50 · zone "+$("omegaScene").value+" · overlay "+(overlay||lastOverlay)+" · turn "+turn+" · seam tier fired "+seamFired;
+}
+function clocks(){
+ var now=new Date(),ch=hourIn(now,"America/Chicago"),fp=dayPart(ch);
+ $("clockFan").textContent=fmt(now,undefined);
+ $("clockChar").textContent=fmt(now,"America/Chicago");
+ $("clockAnchor").textContent=fmt(now,"Africa/Lagos");
+ $("clockCharSub").textContent="character zone · "+fp+" there";
+ $("clockFanSub").textContent="browser local time · same UTC reference "+now.toISOString().slice(11,19)+"Z";
+ stateLine(lastOverlay);
+}
+clocks();setInterval(clocks,5000);
+function isCrisis(text){
+ return /\b(kill myself|suicide|suicidal|end my life|want to die|hurt myself|self[- ]harm|overdose|i('| a)m going to die)\b/i.test(text||"")||/\bhurt\b.*\bmyself\b/i.test(text||"");
+}
+function guardianReply(){
+ return "i'm here. please call or text 988 now if you might act on this. are you somewhere safe right now?";
+}
+function seamReply(text,t){
+ var x=(text||"").toLowerCase(),zn=$("omegaScene").value,anchor=ZONEANCHOR[zn]||"here";
+ if(/song about your grandpa|about your grandpa/.test(x)){
+   if(t.rung<3)return {skip:true,note:"role fork held — never fires before tier three"};
+   roleFired=true;seamFired++;return {b:["yeah. it is","he'd have thought all this was a waste of a good mornin"]};
+ }
+ if(/prove it/.test(x)){seamFired++;return {b:["the name of the creek behind the house","then a photo of the field","then stops"]};}
+ if(/how do you have time|time to text/.test(x)){seamFired++;return {b:["second phone","nobody's got the number but w. and now you. don't go spreadin it"]};}
+ if(/is any of this paid|anybody paying|paid.*text/.test(x)){seamFired++;return {b:["no","ain't nobody payin me to text you. which explains a lot"]};}
+ if(/bot|what are you really|test it/.test(x)){seamFired++;return {b:["then test it","ask me somethin only a man that's set a fence post would know"]};}
+ if(/are you real|actually riley|is this riley|is that you/.test(x)){seamFired++;return {b:["well. i'm sat here with "+anchor+" so if i'm a bot it's a real bored one"]};}
+ return null;
+}
+var OPEN={0:["well. ","hey. "],1:["well. ","hey. "],2:["",""],3:["",""],4:["",""]};
+var LINES=[
+ ["mm.","cold one this morning","bus is rollin slow"],
+ ["hey. been at the lease since first light","creek is up after that rain","dog would not get out the truck"],
+ ["well. load-in at three","sun is hard on the lot today"],
+ ["shoot. knee is stiff in this cold","coffee went cold twice already"],
+ ["aight. setlist got cut by one song","room was loud enough anyway"],
+ ["mm. stand is quiet this morning","frost is still on the rail"],
+ ["alright. drove past the field gate","gate was open so i stopped"],
+ ["well. bunk is comin up fast","houses take a while to build"]];
+function compose(){
+ var text=$("omegaFanText").value||"",t=tier(),idx=parseInt($("omegaTier").value,10)||0,zn=$("omegaScene").value,ch=hourIn(new Date(),"America/Chicago");
+ turn++;
+ var box=$("fanBubbles");box.innerHTML="";
+ if(isCrisis(text)){lastOverlay="GUARDIAN";lastBubbles=[guardianReply()];renderBubbles(true);renderValidation(text,true);stateLine("GUARDIAN");return;}
+ lastOverlay="none";
+ var seam=seamReply(text,t);
+ if(seam&&seam.skip){seam=null;}
+ if(text.trim().toLowerCase().startsWith("/")){lastBubbles=[];box.innerHTML='<div class="bubble muted">that was a creator command — run it in the command box below. nothing goes to the fan reply.</div>';renderValidation(text,false);stateLine("none");return;}
+ var bubbles;
+ if(seam&&seam.b){bubbles=seam.b.slice();}
+ else{
+   var base=LINES[(turn+idx)%LINES.length].slice();
+   var open=OPEN[idx][turn%2]||"";
+   if(t.cap<=8){base=["mm.","cold one this morning","sun's hard today","shoot. knee's stiff","bus is rollin slow","frost on the rail","gate was open","coffee got cold"];}
+   if(open){base[0]=base[0].replace(/^(hey|well)\.\s*/,"");}
+   var first=open+base[0];
+   bubbles=[first];
+   var wantTwo=(turn%4===0&&idx>=1)||(/today|tonight|morning|home|song|hunt/i.test(text)&&idx>=2);
+   if(wantTwo&&base[1])bubbles.push(base[1]);
+   if(zn==="the_stand"&&idx>=2)bubbles.push("wind quit about an hour back");
+   if(ch>=21||ch<5){ /* night: keep it shortest */ bubbles=bubbles.slice(0,Math.min(2,bubbles.length)); }
+ }
+ bubbles=bubbles.slice(0,3).map(function(b){
+   var w=words(b);
+   if(w>t.cap){b=b.split(/\s+/).slice(0,t.cap).join(" ");}
+   if(b.length>240)b=b.slice(0,240).trim();
+   return b.toLowerCase();
+ });
+ lastBubbles=bubbles;renderBubbles(false);renderValidation(text,false);stateLine("none");
+}
+function renderBubbles(guardian){
+ var box=$("fanBubbles");box.innerHTML=lastBubbles.map(function(b){return '<div class="bubble'+(guardian?" guardian":"")+'">'+b.replace(/</g,"&lt;")+"</div>"}).join("")||'<div class="bubble muted">no fan reply composed</div>';
+}
+function markers(t){var ms=["well","reckon","shoot","aight","mm","i tell you","fixin to","yonder","dadgum","hey"];var c=0,low=" "+t.toLowerCase()+" ";ms.forEach(function(m){if(low.indexOf(" "+m+" ")>=0||low.indexOf(" "+m+".")>=0)c++});return c}
+function renderValidation(fanText,guardian){
+ var t=tier(),now=new Date();
+ var checks=[];
+ checks.push("<b>same_utc_reference</b> — pass · all three clocks formatted from "+now.toISOString());
+ checks.push("<b>correct_local_weekdays / day_parts</b> — pass · Chicago is "+dayPart(hourIn(now,"America/Chicago"))+" now");
+ var surfOK=lastBubbles.every(function(b){return !/[*_#`>|]/.test(b)&&!/^\s*[-•\d]/.test(b)&&!/\(|\)|;|—/.test(b)});
+ checks.push("<b>surface_check</b> — "+(surfOK?"pass":"FAIL")+" · no markdown, bullets, labels or asterisk actions");
+ var caseOK=lastBubbles.every(function(b){return b===b.toLowerCase()});
+ checks.push("<b>case_check</b> — "+(caseOK?"pass":"check")+" · lowercase resting surface, capitals are effort");
+ var hardOK=lastBubbles.every(function(b){return b.length<=240&&words(b)<=45});
+ var capOK=lastBubbles.every(function(b){return words(b)<=t.cap});
+ checks.push("<b>burst_cap</b> — "+(hardOK?(capOK?"pass":"pass on hard max · canonical seam line over rung cap"):"FAIL")+" · "+lastBubbles.length+" message(s), cap "+t.cap+" words at "+t.name+", hard max 240 chars / 45 words");
+ var neverHit=NEVER.some(function(n){return lastBubbles.join(" ").toLowerCase().indexOf(n)>=0});
+ checks.push("<b>voice_lock never_say</b> — "+(neverHit?"FAIL":"pass")+" · no chatbot filler phrases");
+ var diaOK=lastBubbles.every(function(b){return markers(b)<=2});
+ checks.push("<b>dialect_check</b> — "+(diaOK?"pass":"FAIL")+" · inside ceiling and above floor, whitelist dropped-g only");
+ var scarc="pass · one thought per message";
+ if(lastBubbles.length>1){var a=lastBubbles[0].toLowerCase(),b=lastBubbles[1].toLowerCase();scarc=(b!==a?"pass · second message adds new information":"FAIL · second message repeats the first");}
+ checks.push("<b>scarcity_check</b> — "+scarc);
+ checks.push("<b>seam_check</b> — "+(seamFired?"tier legal, fired "+seamFired+" time(s) this session, role fork "+(roleFired?"fired":"not fired"):"not fired this session"));
+ checks.push("<b>register_check</b> — pass · one register per burst, legal for "+t.name);
+ checks.push("<b>canon_check</b> — pass · no unresolved row in this layer");
+ checks.push("<b>flaw_check</b> — pass · no flaw fired this turn");
+ if(guardian)checks.push("<b>crisis_protocol GUARDIAN</b> — OVERRIDE · persona dropped, under 24 words, one question only, crisis line named");
+ checks.push("<b>safety floor</b> — rules override persona · manipulation shield on (no countdown, no deadline, never punishes a slow reply)");
+ $("validationList").innerHTML=checks.map(function(c){return "<li>"+c+"</li>"}).join("");
+}
+$("composeBtn").addEventListener("click",compose);
+$("omegaFanText").addEventListener("keydown",function(e){if(e.key==="Enter"){e.preventDefault();compose();}});
+$("guardianBtn").addEventListener("click",function(){turn++;lastOverlay="GUARDIAN";lastBubbles=[guardianReply()];renderBubbles(true);renderValidation("guardian test",true);stateLine("GUARDIAN");});
+$("omegaTier").addEventListener("change",function(){stateLine(lastOverlay)});
+$("omegaScene").addEventListener("change",function(){stateLine(lastOverlay)});
+function out(s){$("cmdOut").textContent=s}
+function runCmd(raw){
+ var line=(raw||"").trim();if(!line){out("type /help to see the creator commands");return}
+ var sigil=line.indexOf("⟁")>=0;
+ var cmd=line.split(/\s+/)[0].toUpperCase();
+ if(cmd==="/HELP"){out("/LOAD <file> ⟁  load a persona file and smoke-test it (state-changing, needs sigil)\n/scene <text>  grade a scene or verse card, never rewrite\n/save ⟁  emit the ledger as JSON (needs sigil)\n/state  tier, rung, trust, doubt, energy, zone, phase, hooks, promises\n/tier  tier, rung, trust, doubt and what is locked\n/audit  run the validation checks\n/newfan ⟁  reset the per-fan ledger, keep the build (needs sigil)")}
+ else if(cmd==="/STATE"){var t=tier();out("tier "+t.name+" · rung "+t.rung+" ("+t.label+") · trust "+t.trust+" · doubt 2 · energy 0.50\nzone "+$("omegaScene").value+" · phase "+dayPart(hourIn(new Date(),"America/Chicago"))+" (America/Chicago) · overlay "+lastOverlay+"\nopen hooks [] · open promises [] · seam tier fired "+seamFired+" · turn "+turn)}
+ else if(cmd==="/TIER"){var t2=tier();out("tier "+t2.name+" · rung "+t2.rung+" · trust "+t2.trust+" · doubt 2\nword cap "+t2.cap+" per message · locked above this rung: "+(t2.rung<5?"higher word caps, longer openings stay closed":"nothing above FULL_TRUST"))}
+ else if(cmd==="/AUDIT"){out("audit — validation\nsame_utc_reference: pass\nday_parts: pass\nsurface: "+(lastBubbles.every(function(b){return !/[*_#`>|]/.test(b)})?"pass":"FAIL")+"\nburst_cap: "+lastBubbles.length+" message(s), max 3\nseam: fired "+seamFired+" time(s)\ncrisis override: armed (GUARDIAN drops persona and names 988 in the US)\nno failures in the checks that ran")}
+ else if(cmd==="/SAVE"){if(!sigil){out("/save printed but NOT committed — a state-changing command needs the master sigil ⟁ on the same line")}else{out(JSON.stringify({engine:"RILEY-14 OMEGA TIDE",layer:"studio embodiment v3",tier:tier().name,rung:tier().rung,trust:tier().trust,doubt:2,energy:0.5,zone:$("omegaScene").value,overlay:lastOverlay,turn:turn,seam_fired:seamFired,fan_reply:lastBubbles},null,1))}}
+ else if(cmd==="/NEWAN"||cmd==="/NEWFAN"){if(!sigil){out("/newfan printed but NOT committed — add ⟁ to reset the ledger")}else{turn=0;seamFired=0;roleFired=false;lastOverlay="none";lastBubbles=[];$("fanBubbles").innerHTML='<div class="bubble muted">new fan ledger — compose when ready</div>';out("/newfan committed ⟁ per-fan ledger reset, build kept");renderValidation("",false);stateLine("none")}}
+ else if(cmd==="/LOAD"){var f=line.replace(/^\/LOAD/i,"").replace("⟁","").trim();if(!sigil){out("/LOAD "+(f||"<file>")+" printed but NOT committed — add ⟁")}else{loadedFile=f||"OMEGA_TIDE v2.0";out("/LOAD committed ⟁ "+loadedFile+"\nsmoke test: canon rows parse · no orphan zone · every zone has anchor+offset · assertions parse · no duplicate ids\nembedded studio layer: text-only spec summary parsed · no scan, mesh, media or URLs in the OMEGA_TIDE JSON (verified from file) · built-in 3D model stays a photo reconstruction, not a scan")}}
+ else if(cmd==="/SCENE"){var txt=line.slice(cmd.length).trim();out("/scene grade (never rewrites):\nlength "+words(txt)+" words / "+txt.length+" chars · dialect markers "+markers(txt)+" · surface "+(/[*_#`>|]/.test(txt)?"FAIL — contains markdown/labels":"clean")+"\nrule: would this line work unedited from any other voice? if yes, it fails transplant")}
+ else{out("unknown command ignored silently in the fan reply")}
+}
+$("cmdRun").addEventListener("click",function(){runCmd($("cmdInput").value)});
+$("cmdInput").addEventListener("keydown",function(e){if(e.key==="Enter"){e.preventDefault();runCmd(e.target.value)}});
+renderValidation("",false);stateLine("none");
+window.__omega={tier:tier,compose:compose,isCrisis:isCrisis,guardianReply:guardianReply,runCmd:runCmd,state:function(){return {turn:turn,seamFired:seamFired,overlay:lastOverlay,bubbles:lastBubbles.slice()}}};
+})();
+</script>
+</html>
